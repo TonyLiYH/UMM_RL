@@ -2,7 +2,7 @@
 id: T871
 title: Predict fixed-history damage and locate its stages in both output modalities
 parent: T000
-status: ready
+status: running
 priority: P0
 owner: umm-pt-coordinator
 reviewer: user

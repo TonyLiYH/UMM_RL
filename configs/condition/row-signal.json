@@ -1,0 +1,27 @@
+{
+ "worker": "b4bb39fb570ab930033a5d5b4106cbfa3569ae84",
+ "evidence": "68d61a7e8fe1353bcaeeb529d8af550e790c00e0",
+ "readings": [
+  "TX",
+  "IX",
+  "TD",
+  "ID"
+ ],
+ "fraction": 0.1,
+ "methods": [
+  "raw",
+  "unit"
+ ],
+ "tolerance": 5e-05,
+ "bootstrap": 2000,
+ "bootstrap_seed": 808128,
+ "floor": 1e-08,
+ "random_seed": 814128,
+ "random_count": 128,
+ "solver": "bf240d77aa096a04c0522095b85f6b4ebffa446d",
+ "t811": "3c3ea2274a064750185f874a95791572d708b070",
+ "t814": "8e5bbec989894177c30dfa8b919cb19684f745ec",
+ "t817": "b2ecec900b11711a375c78cd14fd0cb00ef3ef69",
+ "gradient_tolerance": 5e-05,
+ "share_tolerance": 5e-05
+}
