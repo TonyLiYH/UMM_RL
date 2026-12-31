@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "run_id": "ummfd-1231-d82",
+ "task_id": "T871",
+ "run_kind": "diagnostic",
+ "source_revision": "4d4f5f67fc610f3b5b53a27bc9fb7d5b80357b34",
+ "execution_revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+ "execution_revisions": {
+  "t871_janus_check_fp32_0of1_a1": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+  "t871_janus_test_fp32_0of4_a1": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+  "t871_janus_test_fp32_1of4_a1": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+  "t871_janus_test_fp32_2of4_a1": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+  "t871_janus_test_fp32_3of4_a1": "3c6739e33c3b2b9f5dd85479cd608f602184e64b"
+ },
+ "dirty": false,
+ "config_sha256": "c01adc3f81da1e5fa3e65236818521fa58b2081a1ce2f5be3d462e2f11c53055",
+ "config_hashes": {
+  "full-spectrum.json": "72d9c4f11d020f011b47c7b2ec82edfb1781cc6f020bfea7db0f9c6af471c05a",
+  "matrix-gradients.json": "98158805ae5ff15ad3dd005c4e1f37be435ed5d96bd07ce053b758f083e16644",
+  "fact-transfer.json": "be4d0db7da531f61524d2161d936df03a3554164410046ebe1b4eae3a1be8556",
+  "row-transfer.json": "31432d27117744bfe753645f548bb71af379420bb798ff8a9afe1d7e4178b8a7",
+  "mechanism.json": "c01adc3f81da1e5fa3e65236818521fa58b2081a1ce2f5be3d462e2f11c53055",
+  "decisions.json": "3db25b61711aab705a9fa4fc6b52627814f0a2ff1edea39c049607f323594b7c",
+  "free.json": "92f79473a515987e95b31a6a67a6dad585027a7afeef5d07286f135e24bd2fa0",
+  "row-signal.json": "554c1d0ecbd3a5bcb15c56b24895de901f1a05a96254a8b840ce50795d301b85",
+  "coverage-reference.json": "b1df24edf706962282a1578755aee312cf623e30097e07e6172ed2eae8dfb7a6",
+  "joint-map.json": "8222bfef4ead99b911554637a0dde455cb22a203af6809e9f778d5ad8e171add",
+  "pilot.json": "35ef5c13fefc15f5130d0c19d87368e08f23ddc131b481c72bb8a41eddf6a553",
+  "coverage.json": "da37064bd3b03b0088fb716d01a364991f29cc81d7b675e3e457a70c985468c3",
+  "per-target.json": "1772c0bd77ff1618b72d2554c9eb8433241305b776c61f77ac2acb57495b6141",
+  "held-rows.json": "ed46e0e38b7debc3c052a7934618dfb313d056e8f41ac531a803cc10b2bdb923",
+  "equal-effect.json": "f0c998d020cc6a4d6d569f11524ded5e56535d429c9bd71ea7efe60e18c468f0"
+ },
+ "gate_failure": null,
+ "environment": {
+  "gpu": "NVIDIA H20",
+  "host": "CQ9",
+  "offline": true,
+  "evaluation": "frozen",
+  "time_zone": "UTC+08:00",
+  "torch_versions": "2.6.0+cu124"
+ },
+ "status": "pass",
+ "result_files": [
+  "runs/ummfd-1231-d82/metrics.json",
+  "runs/ummfd-1231-d82/notes.md",
+  "reports/T871/audit.json",
+  "reports/T871/exploratory.json",
+  "reports/T871/first-report.md",
+  "reports/T871/mechanism-summary.json",
+  "reports/T871/openings.json",
+  "reports/T871/paired-tables.md",
+  "reports/T871/result-summary.md",
+  "reports/T871/robustness-plan.md"
+ ],
+ "retry": null,
+ "failed_attempts": {},
+ "attempts": [
+  {
+   "name": "t871_janus_check_fp32_0of1_a1",
+   "host": "H",
+   "card": 0,
+   "family": "janus",
+   "phase": "check",
+   "precision": "fp32",
+   "revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+   "start": "2026-12-31T17:15:36",
+   "end": "2026-12-31T17:18:15",
+   "seconds": 159,
+   "exit": 0,
+   "observations": 20,
+   "log": "/group/40275/yihangli/runtime/cjobs/8b1d81ea9f6a62c2019f7ed61d0c2698/t871_janus_check_fp32_0of1_a1/20261231-171536-eard8nqg/t871_janus_check_fp32_0of1_a1.log",
+   "sha256": "6490a2f37939930b0bb1111aa55246367a7e62c7c8150399cb5e41900312e39c"
+  },
+  {
+   "name": "t871_janus_test_fp32_0of4_a1",
+   "host": "H",
+   "card": 0,
+   "family": "janus",
+   "phase": "test",
+   "precision": "fp32",
+   "revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+   "start": "2026-12-31T17:18:37",
+   "end": "2026-12-31T17:19:52",
+   "seconds": 75,
+   "exit": 0,
+   "observations": 4,
+   "log": "/group/40275/yihangli/runtime/cjobs/8b1d81ea9f6a62c2019f7ed61d0c2698/t871_janus_test_fp32_0of4_a1/20261231-171837-zrc6m0zo/t871_janus_test_fp32_0of4_a1.log",
+   "sha256": "a2a86535e7cd1d83072a2c122c948a7c5581687dea8c3d78c87cf0c636ff261a"
+  },
+  {
+   "name": "t871_janus_test_fp32_1of4_a1",
+   "host": "H",
+   "card": 0,
+   "family": "janus",
+   "phase": "test",
+   "precision": "fp32",
+   "revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+   "start": "2026-12-31T17:20:15",
+   "end": "2026-12-31T17:21:30",
+   "seconds": 75,
+   "exit": 0,
+   "observations": 4,
+   "log": "/group/40275/yihangli/runtime/cjobs/8b1d81ea9f6a62c2019f7ed61d0c2698/t871_janus_test_fp32_1of4_a1/20261231-172014-a1r7n2wo/t871_janus_test_fp32_1of4_a1.log",
+   "sha256": "ef27a506c6a6282644469aad40cf29e5d6d189492bbf9437ed305ca76000424f"
+  },
+  {
+   "name": "t871_janus_test_fp32_2of4_a1",
+   "host": "H",
+   "card": 0,
+   "family": "janus",
+   "phase": "test",
+   "precision": "fp32",
+   "revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+   "start": "2026-12-31T17:21:46",
+   "end": "2026-12-31T17:23:02",
+   "seconds": 76,
+   "exit": 0,
+   "observations": 4,
+   "log": "/group/40275/yihangli/runtime/cjobs/8b1d81ea9f6a62c2019f7ed61d0c2698/t871_janus_test_fp32_2of4_a1/20261231-172146-zg0cuual/t871_janus_test_fp32_2of4_a1.log",
+   "sha256": "0990d5b97d2cbe60f36055011ae581647620872b64d853dd8933b49b8617de41"
+  },
+  {
+   "name": "t871_janus_test_fp32_3of4_a1",
+   "host": "H",
+   "card": 0,
+   "family": "janus",
+   "phase": "test",
+   "precision": "fp32",
+   "revision": "3c6739e33c3b2b9f5dd85479cd608f602184e64b",
+   "start": "2026-12-31T17:23:24",
+   "end": "2026-12-31T17:24:40",
+   "seconds": 76,
+   "exit": 0,
+   "observations": 4,
+   "log": "/group/40275/yihangli/runtime/cjobs/8b1d81ea9f6a62c2019f7ed61d0c2698/t871_janus_test_fp32_3of4_a1/20261231-172324-e613rkxq/t871_janus_test_fp32_3of4_a1.log",
+   "sha256": "0f24c261058bfb5155d7da7ce17c2cf5e923334891252a1bf3e7da8e48996394"
+  }
+ ],
+ "pending": [],
+ "artifacts": [
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/axes.npz",
+   "kind": "npz",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/axes.npz",
+   "sha256": "454e94eaf1a1f60e1a3738c8b6125267fc929893d243a828daab058daeb38928",
+   "bytes": 2837436
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/devices.txt",
+   "kind": "txt",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/devices.txt",
+   "sha256": "a9d001d55e32d52883bf2ffdb08b37be3eebca4d25dc8b83c52ddfd8353fdb3d",
+   "bytes": 334
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/done.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/done.json",
+   "sha256": "a6cc8f82993e06c923455b1ebab160d0fad0aef72d778b1da977c993ac2dd37f",
+   "bytes": 488
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/fit.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/fit.json",
+   "sha256": "e94ef05f3a6307b0466d5f6e153b2dcb8c62df7269083b21540739cada4ce521",
+   "bytes": 711783
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/locked.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/locked.json",
+   "sha256": "7623a78823e3f52ae4aecef3333db1e2d767a29ea7026e2a66cf13a07dd0383e",
+   "bytes": 332
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/meta.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/meta.json",
+   "sha256": "0f973960cea2994719d541e555ecbcd8b41bad19b7b4f1c8dd0c6c9c0b9cdf08",
+   "bytes": 2582
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/paired.jsonl",
+   "kind": "jsonl",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/paired.jsonl",
+   "sha256": "328fea03c8256e232299352c171e475895b606346a57ea0b6b80ed817c13baec",
+   "bytes": 239913
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1/storage.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1/storage.json",
+   "sha256": "f9dbe45ab88e8c71a18538c723bf360fe50fea14fa8af4352063fe9acc7dcd10",
+   "bytes": 387
+  },
+  {
+   "artifact_id": "t871_janus_check_fp32_0of1_a1.slot",
+   "kind": "slot",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_check_fp32_0of1_a1.slot",
+   "sha256": "13beebb33797999fc56f832800a9a35728fbe480f7f2c797acc3f988fa1411d2",
+   "bytes": 96
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1/devices.txt",
+   "kind": "txt",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1/devices.txt",
+   "sha256": "3bfcfa862a793e383a501e649050f4914dac9d18265a40849705663a4afca5ac",
+   "bytes": 334
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1/done.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1/done.json",
+   "sha256": "851f39f9a6b2ccf056791fabeb02067cb72e5c236d2d2ebf686ed11ecef65862",
+   "bytes": 391
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1/meta.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1/meta.json",
+   "sha256": "8886c6452553c48acf040932d6ffbcf4179f28ebc21095c4d72121380edd59b7",
+   "bytes": 2199
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1/paired.jsonl",
+   "kind": "jsonl",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1/paired.jsonl",
+   "sha256": "18a68bfffefcae33124861aba4d5432d975d4c1a0bb2588bb863f25c15846e8e",
+   "bytes": 119937
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1/storage.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1/storage.json",
+   "sha256": "f9dbe45ab88e8c71a18538c723bf360fe50fea14fa8af4352063fe9acc7dcd10",
+   "bytes": 387
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_0of4_a1.slot",
+   "kind": "slot",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_0of4_a1.slot",
+   "sha256": "bd38ee987344b62ce023c09f30cd56312b082840cde457ddcdafff34c16c8bf9",
+   "bytes": 94
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1/devices.txt",
+   "kind": "txt",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1/devices.txt",
+   "sha256": "3bfcfa862a793e383a501e649050f4914dac9d18265a40849705663a4afca5ac",
+   "bytes": 334
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1/done.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1/done.json",
+   "sha256": "5e708d064cc99889217e456f7640ab9c851fbad43615ee07ea8c72312661447c",
+   "bytes": 392
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1/meta.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1/meta.json",
+   "sha256": "ff0b876f2365c5be690d6dba7058a7e7113daaa35f72343fdfada63e45579bcf",
+   "bytes": 2201
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1/paired.jsonl",
+   "kind": "jsonl",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1/paired.jsonl",
+   "sha256": "ce6d9b365c1a5588bf5337f64c83c250c53040018ccee82d8673e090ad5fb2a2",
+   "bytes": 119919
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1/storage.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1/storage.json",
+   "sha256": "f9dbe45ab88e8c71a18538c723bf360fe50fea14fa8af4352063fe9acc7dcd10",
+   "bytes": 387
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_1of4_a1.slot",
+   "kind": "slot",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_1of4_a1.slot",
+   "sha256": "6b51160f24bb4bddb22976fabadfe5be19d876d60ff8fd7d2474f1954cbc83d9",
+   "bytes": 94
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1/devices.txt",
+   "kind": "txt",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1/devices.txt",
+   "sha256": "3bfcfa862a793e383a501e649050f4914dac9d18265a40849705663a4afca5ac",
+   "bytes": 334
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1/done.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1/done.json",
+   "sha256": "58980ed4e21f53b092c99f42d6825023bda89b2b6da90f360e6191400db8cce9",
+   "bytes": 391
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1/meta.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1/meta.json",
+   "sha256": "23ba98f38dee0a7251fff35484e122e4d2a2ae752e7705f391811c418aca94b3",
+   "bytes": 2183
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1/paired.jsonl",
+   "kind": "jsonl",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1/paired.jsonl",
+   "sha256": "6d3ca044539c421a7a056bf6ab289826f59b0305b877d3c0e437cc79ea6160b5",
+   "bytes": 119853
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1/storage.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1/storage.json",
+   "sha256": "f9dbe45ab88e8c71a18538c723bf360fe50fea14fa8af4352063fe9acc7dcd10",
+   "bytes": 387
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_2of4_a1.slot",
+   "kind": "slot",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_2of4_a1.slot",
+   "sha256": "b02173ecbc40de4d3644982f4ec225143aa98fa5d984794e7aea023a0f3c1ee9",
+   "bytes": 94
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1/devices.txt",
+   "kind": "txt",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1/devices.txt",
+   "sha256": "abfd83a0b6ca1738e784be07a9f3e037d1e1df7a749ef3a263e7c896a17c591f",
+   "bytes": 334
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1/done.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1/done.json",
+   "sha256": "650d7845e777c5bd04158beaeafc32d8e6933f7b5ac40078a5bda78dd5ece4ae",
+   "bytes": 392
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1/meta.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1/meta.json",
+   "sha256": "b35d4818b8353b62b51911880735929acc1d1f95538372f931c2eff8dd28f2bc",
+   "bytes": 2201
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1/paired.jsonl",
+   "kind": "jsonl",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1/paired.jsonl",
+   "sha256": "e58d96aa82224b41be9353e7fbc0f09175a79685c21834da4233825c8bb94c15",
+   "bytes": 120154
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1/storage.json",
+   "kind": "json",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1/storage.json",
+   "sha256": "f9dbe45ab88e8c71a18538c723bf360fe50fea14fa8af4352063fe9acc7dcd10",
+   "bytes": 387
+  },
+  {
+   "artifact_id": "t871_janus_test_fp32_3of4_a1.slot",
+   "kind": "slot",
+   "canonical_uri": "/group/40275/yihangli/experiments/umm-pt/runs/ummfd-1231-d82/t871_janus_test_fp32_3of4_a1.slot",
+   "sha256": "7d26c87c596a71740bb14bd00bb19c68cb80ec963dd717ec23d2eb3a413a2da5",
+   "bytes": 94
+  }
+ ],
+ "gpu_slot_seconds": 461
+}
