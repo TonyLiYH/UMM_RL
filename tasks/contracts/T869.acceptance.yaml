@@ -1,0 +1,13 @@
+schema_version: 1
+task_id: T869
+base_ref: origin/main
+required_files: [reports/T869/free-summary.json, configs/condition/decisions.json, reports/T869/first-report.md, reports/T869/result-summary.md, runs/ummfd-1231-d80/manifest.json, runs/ummfd-1231-d80/metrics.json, runs/ummfd-1231-d80/notes.md]
+commands:
+  - {name: state, command: "PYTHONPATH=src .venv/bin/python -m comppareto.repo_state.cli --root ."}
+  - {name: tests, command: "PYTHONPATH=src .venv/bin/python -m pytest -q"}
+  - {name: compile, command: "PYTHONPATH=src .venv/bin/python -m compileall -q src tests"}
+  - {name: whitespace, command: "git diff --check origin/main...HEAD"}
+metrics:
+  - {file: runs/ummfd-1231-d80/metrics.json, path: models_complete, op: "==", value: 1}
+  - {file: runs/ummfd-1231-d80/metrics.json, path: restoration, op: "==", value: true}
+forbidden_claims: []

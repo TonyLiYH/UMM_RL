@@ -1,5 +1,7 @@
 # UMM_RL authoritative task tree
 
+[T869](T869-free-generation.md) 固定图像与文本方向，检验自由生成的原有命中。
+
 Task files are the unique source of truth for task status. `PROGRESS.md` summarizes milestones. `ready` authorizes the stated work; `planned` requires a later local gate; `revision_needed` requires repair and review; `accepted` means locally reviewed and merged; `stopped` records a deliberate end to that task. Remote executors may submit evidence but may not accept their own work.
 
 ## Current mainline: parameter ownership and plasticity

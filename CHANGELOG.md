@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- T869 加入真实自回归解码、配对采样以及按场景的颜色命中与损失追踪。
+
 ## 2026-08-28
 
 - Added a six-paper core reading TODO covering unified-model transfer, task-specific parameters, multi-objective bilevel learning, inexact hypergradients, nonconvex Hessian-free MOBL, and Show-o2.
