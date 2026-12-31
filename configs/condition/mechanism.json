@@ -1,0 +1,11 @@
+{
+  "source":"midbee/Janus-Pro-R1-Data",
+  "index":"9476073eeb73dace75e2dba335a2da2ca373b9678a6022c7ecb62e7ac763b667",
+  "revision":"dc4c00a8a175820e4d917b5cf540fc8fc96dc4e1",
+  "file":"train-0000-of-0524.parquet",
+  "sha256":"941a38bb445b67bbdca905aeb51ecb87c30cef7330c78db7ca16a747ffb66c11",
+  "fit":[0,4,8,11,15,17,22,27,33,38,45,56],
+  "cal":[31,68,79,85,112,119,133,155],
+  "test":[14,259,41,61,87,92,97,102,135,154,163,168,173,196,233,263],
+  "seed":8711231, "cfg":5.0, "layer":11, "fraction":0.25, "ratio":1.2, "resamples":2000
+}

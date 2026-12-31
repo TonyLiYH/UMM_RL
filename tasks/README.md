@@ -37,3 +37,7 @@ These tasks require an observed interference pattern that simpler ownership-guid
 |---|---|---|
 | T780 | local-research-agent | Prepare the reviewable protocol and ambiguity ledger without GPU work |
 | T711 | remote-gpu-agent under local review | Rebase repair work on latest authorized `main`, implement and test A–E, submit evidence against the revised acceptance contract |
+
+## Parameter diagnostics
+
+[T871](T871-bcd-stages.md) compares prediction of damage in text and image generation under matched weight edits.
