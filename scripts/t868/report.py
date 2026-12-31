@@ -5,7 +5,7 @@ from summary import REPORT,load
 def run():
     rows=load(REPORT/'decision-summary.json')
     lines=['# T868　原本正确的预测保留了多少','',
-           '[预设补测](first-report.md) · [全部干预与逐对读数](decision-summary.json) · [执行清单](../../runs/ummfd-1231-d79/manifest.json)','',
+           '[预设补测](first-report.md) · [保留维数和置零对照](rank-check.md) · [全部干预与逐对读数](decision-summary.json) · [执行清单](../../runs/ummfd-1231-d79/manifest.json)','',
            '固定 Janus-Pro-1B 的真实历史。T 为固定前缀后的文本，I 为图像码。o 为注意力输出，down 为前馈下投影。每折 8 对。保留率等于改动后仍正确的位置数除以原来正确的位置数。新答对的位置另计。KL 取原预测分布到干预后分布，按目标平均再按图对等权。','',
            '|矩阵和折|任务|干预|原正确 / 总数|仍正确|保留率［95% 区间］|新增正确|净变化|预测改变率|KL|',
            '|---|---|---|---:|---:|---:|---:|---:|---:|---:|']
@@ -26,7 +26,7 @@ def run():
             ci=d['ci']
             return '缺失' if not ci else f"{100*d['own_minus_other']:+.2f} [{100*ci[0]:+.2f}, {100*ci[1]:+.2f}]"
         contrasts.append(f'|{k[:-1]}|{t}|'+ '|'.join(map(pp,['dose0','drop','keep16']))+'|')
-    lines+=contrasts+['','这是一项看过部分损失后的探索性补测。相同照片在不同矩阵上重复测量。位置和噪声都不能当作独立样本。保留原来正确的图像码不等于维持整张图像的质量。第 1 折注意力作业发生并发，耗时不作独占性能依据。']
+    lines+=contrasts+['','这是一项看过部分损失后的探索性补测。相同照片在不同矩阵上重复测量。位置和噪声都不能当作独立样本。保留原来正确的图像码不等于维持整张图像的质量。注意力 o1（第二折）作业与另一任务短时共用同一张卡，耗时不作独占性能依据。']
     (REPORT/'result-summary.md').write_text('\n'.join(lines)+'\n')
 
 
