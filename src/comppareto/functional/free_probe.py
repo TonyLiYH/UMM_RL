@@ -75,13 +75,15 @@ def describe(engine: Janus, z: torch.Tensor, config: dict) -> list:
     return captions
 
 
-def paint(engine: Janus, groups: list, config: dict, seed: int) -> tuple:
-    n = sum(len(g[0]) for g in groups)
+def paint(engine: Janus, groups: list, config: dict, seed: list[int]) -> tuple:
+    size = sum(len(g[0]) for g in groups)
+    n = size * len(seed)
     codes = torch.empty(n, config['codes'], dtype=torch.long, device='cuda')
     for ids, x in groups:
         cache = None
-        z = x
-        gen = torch.Generator(device='cuda').manual_seed(seed + 100 * min(ids))
+        z = x.repeat(len(seed), 1, 1)
+        generators = [torch.Generator(device='cuda').manual_seed(v + 100 * min(ids)) for v in seed]
+        ids = [i + replica * size for replica in range(len(seed)) for i in ids]
         errors = torch.zeros((), dtype=torch.bool, device='cuda')
         for i in range(config['codes']):
             hidden, cache = step(engine, z, cache)
@@ -90,7 +92,9 @@ def paint(engine: Janus, groups: list, config: dict, seed: int) -> tuple:
             logp = (null + config['cfg'] * (conditional-null)) / config['temperature']
             errors |= ~torch.isfinite(logp).all()
             # Common random numbers. -log(Exp(1)) is standard Gumbel noise.
-            noise = torch.empty_like(logp).exponential_(generator=gen).clamp_min_(1e-30).log_()
+            noise = torch.cat([torch.empty_like(piece).exponential_(generator=gen)
+                               for piece, gen in zip(logp.chunk(len(seed)), generators, strict=True)])
+            noise.clamp_min_(1e-30).log_()
             token = (logp - noise).argmax(-1)
             codes[ids, i] = token
             z = engine.model.prepare_gen_img_embeds(token.repeat_interleave(2)).float()[:, None, :]
@@ -113,7 +117,8 @@ def main() -> None:
     assert env['FAMILY'] == 'janus' and torch.cuda.is_available() and torch.cuda.device_count() == 1
     assert 0 <= shard < total == (1 if check else 4)
     fold, replicate = divmod(shard, 2)
-    seed = config['seeds'][replicate]
+    seed = config['seeds'][2*replicate:2*replicate+2]
+    assert len(seed) == 2
     label = 'o' + str(fold)
     source = root.parent.parent / prev['run']
     fit = source / prev['fit']

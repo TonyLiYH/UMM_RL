@@ -2,7 +2,7 @@
 id: T870
 title: Test bound visual facts with frozen direction edits on four new seeds
 parent: T000
-status: ready
+status: running
 priority: P0
 owner: umm-pt-coordinator
 reviewer: user
