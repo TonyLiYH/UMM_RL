@@ -32,7 +32,7 @@ def run():
     d = load(REPORT/'bound-summary.json')
     old = load(REPORT/'earlier-geometry.json')
     result = ['# T870　颜色、形状和位置一起评价', '',
-              '[实验方案](first-report.md) · [目视核查](blind-result.md) · [读数核查](agreement.md) · [生成轨迹](first-change.md) · [逐场景证据](bound-summary.json) · [旧样本补算](earlier-geometry.json) · [执行清单](../../runs/ummfd-1231-d81/manifest.json)', '',
+              '[实验方案](first-report.md) · [目视核查](blind-result.md) · [文本复核](language-check.md) · [读数核查](agreement.md) · [生成轨迹](first-change.md) · [逐场景证据](bound-summary.json) · [旧样本补算](earlier-geometry.json) · [执行清单](../../runs/ummfd-1231-d81/manifest.json)', '',
               'Janus-Pro-1B 第 11 层注意力输出。两折是两套分别拟合的方向，使用相同输入。每折文本按 12 段计，图像按 12 个场景各 4 个新种子计。原模型基线跨折重复。每个场景有两个目标，图像须在指定侧出现符合颜色和形状要求的区域。文本核对相邻色词和形状词以及顺序。文本重复读取 T869 相同提示，只作复现。', '',
               '## 任务选择性', '',
               '单位为百分点。数值为本任务方向相对另一方向或随机均值多丢失的原有正确目标比例。末列收益为只保留本任务方向相对置零多保住的比例。区间按六个无序色对整组重抽 2000 次，描述当前提示，未计入重新拟合的波动。', '',
