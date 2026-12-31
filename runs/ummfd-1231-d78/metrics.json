@@ -1,0 +1,10 @@
+{
+ "models_complete": 2,
+ "restoration": true,
+ "diagnostic_only": true,
+ "gpu_hours": 1.2902777777777779,
+ "verified_files": 76,
+ "attempts": 10,
+ "failed_attempts": {},
+ "status": "pass"
+}
