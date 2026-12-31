@@ -2,7 +2,7 @@
 id: T867
 title: Test whether dominant inputs support text and image generation
 parent: T000
-status: ready
+status: running
 priority: P0
 owner: umm-pt-coordinator
 reviewer: user
