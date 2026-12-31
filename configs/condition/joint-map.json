@@ -1,0 +1,1 @@
+{"worker":"b43e1627c4fa638bb5131752822b59cf8d4fce8a","seed":821129,"ranks":[8,16,32],"primary":16,"bands":16,"fractions":[0.1,0.25],"closure":0.00005,"norm_replay":0.0005,"baseline":0.00001,"fold":"pair_index%2","primary_site":"middle","bootstrap":2000,"bootstrap_seed":808128}

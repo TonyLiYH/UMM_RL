@@ -1,0 +1,13 @@
+schema_version: 1
+task_id: T867
+base_ref: origin/main
+required_files: [reports/T867/coverage-summary.json, configs/condition/coverage.json, reports/T867/first-report.md, reports/T867/result-summary.md, runs/ummfd-1231-d78/manifest.json, runs/ummfd-1231-d78/metrics.json, runs/ummfd-1231-d78/notes.md]
+commands:
+  - {name: state, command: "PYTHONPATH=src .venv/bin/python -m comppareto.repo_state.cli --root ."}
+  - {name: tests, command: "PYTHONPATH=src .venv/bin/python -m pytest -q"}
+  - {name: compile, command: "PYTHONPATH=src .venv/bin/python -m compileall -q src tests"}
+  - {name: whitespace, command: "git diff --check origin/main...HEAD"}
+metrics:
+  - {file: runs/ummfd-1231-d78/metrics.json, path: models_complete, op: "==", value: 2}
+  - {file: runs/ummfd-1231-d78/metrics.json, path: restoration, op: "==", value: true}
+forbidden_claims: []

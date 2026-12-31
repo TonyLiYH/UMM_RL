@@ -1,0 +1,1 @@
+{"source":"06eb4a272ec9f52a0b5c0fadd7525edd11ff4741","primary":16,"ranks":[8,16,32],"random_seeds":[821130,867132,867133],"radii":[0.25,0.125],"replay":1e-5,"coverage_atol":0.001,"dose_rtol":0.05,"bootstrap":2000,"bootstrap_seed":8671231}

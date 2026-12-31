@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- T867 增加对预测位置输入主空间的等范数削弱、保留与零矩阵比较。
+
 ## 2026-08-28
 
 - Added a six-paper core reading TODO covering unified-model transfer, task-specific parameters, multi-objective bilevel learning, inexact hypergradients, nonconvex Hessian-free MOBL, and Show-o2.
