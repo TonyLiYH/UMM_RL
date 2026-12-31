@@ -2,7 +2,7 @@
 id: T869
 title: Test free generation after reversible task subspace interventions
 parent: T000
-status: ready
+status: running
 priority: P0
 owner: umm-pt-coordinator
 reviewer: user
