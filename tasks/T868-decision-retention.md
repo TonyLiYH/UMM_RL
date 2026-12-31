@@ -2,7 +2,7 @@
 id: T868
 title: Verify retained decisions after reversible candidate interventions
 parent: T000
-status: ready
+status: running
 priority: P0
 owner: umm-pt-coordinator
 reviewer: user
