@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- T868 在 T867 原生损失之外核验已有正确预测的保留和净变化。
+
 ## 2026-08-28
 
 - Added a six-paper core reading TODO covering unified-model transfer, task-specific parameters, multi-objective bilevel learning, inexact hypergradients, nonconvex Hessian-free MOBL, and Show-o2.

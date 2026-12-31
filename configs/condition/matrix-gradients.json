@@ -1,0 +1,18 @@
+{
+  "t804": "ee775a0b32fe13baf9215b50052ab7d2ff67846d",
+  "t805": "5d688b10d08a5986827f3553b44a10d9a9076df4",
+  "families": {"janus": [5, 11, 17], "show": [6, 13, 20]},
+  "sites": ["o", "down"],
+  "readings": ["TX", "IX", "TD", "ID"],
+  "task_names": {"T": "C", "I": "G"},
+  "pairs": 16,
+  "fraction": 0.1,
+  "bins": 16,
+  "strata": 4,
+  "min_norm": 1e-8,
+  "baseline_tolerance": 1e-5,
+  "prediction_tolerance": 0.2,
+  "projection_tolerance": 0.0005,
+  "bootstrap": 2000,
+  "bootstrap_seed": 806128
+}

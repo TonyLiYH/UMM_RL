@@ -1,5 +1,7 @@
 # UMM_RL authoritative task tree
 
+[T868](T868-decision-retention.md) 比较原始和干预后的正确预测保留。
+
 Task files are the unique source of truth for task status. `PROGRESS.md` summarizes milestones. `ready` authorizes the stated work; `planned` requires a later local gate; `revision_needed` requires repair and review; `accepted` means locally reviewed and merged; `stopped` records a deliberate end to that task. Remote executors may submit evidence but may not accept their own work.
 
 ## Current mainline: parameter ownership and plasticity

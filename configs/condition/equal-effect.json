@@ -1,0 +1,18 @@
+{
+ "base": "4d4f5f67fc610f3b5b53a27bc9fb7d5b80357b34",
+ "t808": "57560c2324d2b7bb567eb12376d80ee9a3637951",
+ "input_run": "ummfd-1228-d19",
+ "families": {"janus":[5,11,17],"show":[6,13,20]},
+ "methods": ["element","column","row"],
+ "readings": ["TX","IX","TD","ID"],
+ "constraints": ["none","mean","X","joint"],
+ "primary": ["element_none","full_joint","element_joint"],
+ "bootstrap_seed": 808128,
+ "bootstrap": 2000,
+ "floor": 1e-8,
+ "rcond": 1e-8,
+ "reference_floor": 1e-6,
+ "min_valid": 0.975,
+ "retain": 0.8,
+ "replay": 1e-8
+}
