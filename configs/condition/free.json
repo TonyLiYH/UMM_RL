@@ -1,0 +1,11 @@
+{
+ "colors":["red","green","blue","yellow"],"rgb":[[220,25,25],[21,160,55],[23,66,223],[246,216,25]],
+ "seeds":[8701101,8701102,8701103,8701104],"draw_seed":8700227,"resamples":2000,
+ "question":"Describe the two shapes from left to right. Include their colors and shapes.",
+ "template":"Two flat solid shapes on a white background. A {a} {s} on the left and a {b} {t} on the right. Simple vector illustration.",
+ "token_limit":48,"cfg":5.0,"codes":576,"temperature":1.0,
+ "arms":["sham","dose0_T","dose0_I","dose0_R0","dose0_R1","dose0_R2","drop_T","drop_I","keep16_T","keep16_I","keep16_R0","zero"],
+ "boundaries":[[340,20],[75,160],[195,255],[40,70]],"chroma":0.28,"brightness":0.26,"thresholds":[0.01,0.02,0.04],
+ "blind":{"shard":0,"ids":[1,3,6,10],"arms":["sham","drop_T","drop_I","zero"]},
+ "previous":"33750ca365a32bcb6af5625c477d2bd431fd0c97"
+}

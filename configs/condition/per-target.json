@@ -1,0 +1,12 @@
+{
+ "t818": "ac0cf121357d6f25d2bc9897ea2bbf66817ef673",
+ "t819": "dc64995a171aab4275e62d78e886b49ea58268b6",
+ "worker": "ddaed735f5cc98814fbd78df5aaf6aec5a7d6ff9",
+ "t814": "8e5bbec989894177c30dfa8b919cb19684f745ec",
+ "tolerance": 0.0005,
+ "replay": 5e-05,
+ "gradient": 5e-05,
+ "floor": 1e-08,
+ "bootstrap": 2000,
+ "bootstrap_seed": 808128
+}

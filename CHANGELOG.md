@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- T870 在 T869 解码上增加多种子配对批次以及几何属性检查。
+
 ## 2026-08-28
 
 - Added a six-paper core reading TODO covering unified-model transfer, task-specific parameters, multi-objective bilevel learning, inexact hypergradients, nonconvex Hessian-free MOBL, and Show-o2.
