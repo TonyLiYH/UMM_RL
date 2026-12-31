@@ -5,6 +5,8 @@ import subprocess
 import sys
 import json
 from audit import audit
+from decomposition import inspect
+from tables import render
 from summary import CFG,RAW,RUN,REPORT,collect,digest,load,save
 
 TASK='T871'
@@ -60,6 +62,8 @@ def verify(ledger: dict) -> None:
     report=collect()
     assert report==load(REPORT/SUMMARY)
     assert audit()==load(REPORT/'audit.json')
+    assert inspect()==load(REPORT/"exploratory.json")
+    assert render()==(REPORT/"paired-tables.md").read_text()
     metrics=dict(models_complete=len(FAMILIES),restoration=True,diagnostic_only=True,
                  gpu_hours=ledger['gpu_slot_seconds']/3600,verified_files=len(artifacts),
                  attempts=len(keys),failed_attempts={},status='pass')

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- T871 增加固定历史下的激活、谱响应与梯度对照。按候选族留出，核对可逆权重干预和分阶段损伤。
+
 ## 2026-08-28
 
 - Added a six-paper core reading TODO covering unified-model transfer, task-specific parameters, multi-objective bilevel learning, inexact hypergradients, nonconvex Hessian-free MOBL, and Show-o2.
